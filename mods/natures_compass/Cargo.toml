@@ -1,0 +1,39 @@
+[package]
+name = "natures_compass"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+description = "Search for any biome (vanilla or modded) in the current dimension on Horizon."
+
+[package.metadata.horizon]
+sdk = "7ec3f5b46c2cd06bff377e8080bffef3e7edff19"
+
+[dependencies]
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }
+horizon-core = { path = ".horizon/sdk/api/crates/horizon-core" }
+compass-core = { path = "../../crates/compass-core" }
+log = "0.4"
+
+[dev-dependencies]
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api", features = ["testing"] }
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[workspace]
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"

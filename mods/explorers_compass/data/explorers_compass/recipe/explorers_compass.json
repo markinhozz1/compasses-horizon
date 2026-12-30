@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WSW",
+    "SCS",
+    "WSW"
+  ],
+  "key": {
+    "W": "minecraft:cobweb",
+    "S": "minecraft:cracked_stone_bricks",
+    "C": "minecraft:compass"
+  },
+  "result": {
+    "id": "explorers_compass:explorers_compass",
+    "count": 1
+  }
+}

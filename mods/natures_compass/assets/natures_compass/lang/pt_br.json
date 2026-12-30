@@ -1,0 +1,21 @@
+{
+  "item.natures_compass.natures_compass": "Bússola da Natureza",
+  "itemGroup.natures_compass": "Nature's Compass",
+  "gui.natures_compass.title": "Nature's Compass - Biomas",
+  "gui.natures_compass.search": "Buscar",
+  "gui.natures_compass.reset": "Resetar",
+  "gui.natures_compass.teleport": "Teleportar",
+  "gui.natures_compass.close": "Fechar",
+  "gui.natures_compass.filter_hint": "Digite para filtrar biomas...",
+  "gui.natures_compass.found": "Encontrado!",
+  "gui.natures_compass.not_found": "Não encontrado",
+  "gui.natures_compass.not_found_range": "Não encontrado no alcance.",
+  "gui.natures_compass.not_searched": "Não buscado",
+  "gui.natures_compass.searching": "Buscando...",
+  "gui.natures_compass.reset_done": "Bússola resetada.",
+  "gui.natures_compass.select_hint": "Selecione um bioma e clique em Buscar.",
+  "gui.natures_compass.right_click_hint": "Clique direito para buscar",
+  "gui.natures_compass.other_dim": "Outra dimensão",
+  "gui.natures_compass.sort.name": "A-Z",
+  "gui.natures_compass.sort.source": "Mod"
+}

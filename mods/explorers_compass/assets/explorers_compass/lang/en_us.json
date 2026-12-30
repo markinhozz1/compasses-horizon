@@ -1,0 +1,21 @@
+{
+  "item.explorers_compass.explorers_compass": "Explorer's Compass",
+  "itemGroup.explorers_compass": "Explorer's Compass",
+  "gui.explorers_compass.title": "Explorer's Compass - Structures",
+  "gui.explorers_compass.search": "Search",
+  "gui.explorers_compass.reset": "Reset",
+  "gui.explorers_compass.teleport": "Teleport",
+  "gui.explorers_compass.close": "Close",
+  "gui.explorers_compass.filter_hint": "Type to filter structures...",
+  "gui.explorers_compass.found": "Found!",
+  "gui.explorers_compass.not_found": "Not found",
+  "gui.explorers_compass.not_found_range": "Not found nearby.",
+  "gui.explorers_compass.not_searched": "Not searched",
+  "gui.explorers_compass.searching": "Searching...",
+  "gui.explorers_compass.reset_done": "Compass reset.",
+  "gui.explorers_compass.select_hint": "Select a structure and click Search.",
+  "gui.explorers_compass.right_click_hint": "Right-click to search",
+  "gui.explorers_compass.other_dim": "Other dimension",
+  "gui.explorers_compass.sort.name": "A-Z",
+  "gui.explorers_compass.sort.source": "Mod"
+}

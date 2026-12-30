@@ -1,0 +1,21 @@
+{
+  "item.explorers_compass.explorers_compass": "Bússola do Explorador",
+  "itemGroup.explorers_compass": "Explorer's Compass",
+  "gui.explorers_compass.title": "Explorer's Compass - Estruturas",
+  "gui.explorers_compass.search": "Buscar",
+  "gui.explorers_compass.reset": "Resetar",
+  "gui.explorers_compass.teleport": "Teleportar",
+  "gui.explorers_compass.close": "Fechar",
+  "gui.explorers_compass.filter_hint": "Digite para filtrar estruturas...",
+  "gui.explorers_compass.found": "Encontrada!",
+  "gui.explorers_compass.not_found": "Não encontrada",
+  "gui.explorers_compass.not_found_range": "Não encontrada por perto.",
+  "gui.explorers_compass.not_searched": "Não buscada",
+  "gui.explorers_compass.searching": "Buscando...",
+  "gui.explorers_compass.reset_done": "Bússola resetada.",
+  "gui.explorers_compass.select_hint": "Selecione uma estrutura e clique em Buscar.",
+  "gui.explorers_compass.right_click_hint": "Clique direito para buscar",
+  "gui.explorers_compass.other_dim": "Outra dimensão",
+  "gui.explorers_compass.sort.name": "A-Z",
+  "gui.explorers_compass.sort.source": "Mod"
+}

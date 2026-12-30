@@ -1,0 +1,21 @@
+{
+  "item.natures_compass.natures_compass": "Nature's Compass",
+  "itemGroup.natures_compass": "Nature's Compass",
+  "gui.natures_compass.title": "Nature's Compass - Biomes",
+  "gui.natures_compass.search": "Search",
+  "gui.natures_compass.reset": "Reset",
+  "gui.natures_compass.teleport": "Teleport",
+  "gui.natures_compass.close": "Close",
+  "gui.natures_compass.filter_hint": "Type to filter biomes...",
+  "gui.natures_compass.found": "Found!",
+  "gui.natures_compass.not_found": "Not found",
+  "gui.natures_compass.not_found_range": "Not found within range.",
+  "gui.natures_compass.not_searched": "Not searched",
+  "gui.natures_compass.searching": "Searching...",
+  "gui.natures_compass.reset_done": "Compass reset.",
+  "gui.natures_compass.select_hint": "Select a biome and click Search.",
+  "gui.natures_compass.right_click_hint": "Right-click to search",
+  "gui.natures_compass.other_dim": "Other dimension",
+  "gui.natures_compass.sort.name": "A-Z",
+  "gui.natures_compass.sort.source": "Mod"
+}

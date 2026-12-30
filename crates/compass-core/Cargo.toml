@@ -1,0 +1,14 @@
+[package]
+name = "compass-core"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Shared pure-Rust domain logic for Nature's Compass and Explorer's Compass on Horizon."
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"

@@ -1,0 +1,9 @@
+id = "explorers_compass"
+name = "Explorer's Compass"
+version = "0.1.0"
+description = "Locate any vanilla or modded structure in your current dimension with a live search GUI, directional needle, and HUD overlay."
+authors = ["markinhozz1"]
+license = "MIT"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]

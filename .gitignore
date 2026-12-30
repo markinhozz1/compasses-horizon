@@ -1,0 +1,9 @@
+/target/
+/dist/
+**/.horizon/
+**/target/
+__pycache__/
+*.pyc
+*.hmod
+.DS_Store
+Thumbs.db
